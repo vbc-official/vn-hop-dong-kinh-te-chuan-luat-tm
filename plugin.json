@@ -1,0 +1,17 @@
+{
+  "name": "vn-hop-dong-kinh-te-chuan-luat-tm",
+  "displayName": "Soạn thảo Hợp đồng Kinh tế Mẫu Chuẩn Luật Thương mại, Bộ luật Dân sự và Kỹ thuật Trình bày A4",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/vn-hop-dong-kinh-te-chuan-luat-tm",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Soạn thảo Hợp đồng Kinh tế Mẫu Chuẩn Luật Thương mại, Bộ luật Dân sự và Kỹ thuật Trình bày A4 - Hợp đồng kinh tế/thương mại song phương chuẩn Bộ luật | AI Skill Hành chính NĐ 30/2020",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill vn-hop-dong-kinh-te-chuan-luat-tm cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho vn-hop-dong-kinh-te-chuan-luat-tm"
+  ]
+}
